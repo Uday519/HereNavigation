@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">Here Navigation</string>
+    <string name="search_place">Search place</string>
+    <string name="search">Search</string>
+    <string name="show_route">Show Route</string>
+</resources>
